@@ -6,4 +6,4 @@ Tentativa de conectar o Codex (GPT 5.6 Sol) ao editor do Unity com o MCP for Uni
 
 | Arquivo | Conteúdo |
 | --- | --- |
-| [1-unity-sol-e-espelhos.png](evidencias/1-unity-sol-e-espelhos.png) | Projeto no Unity: o Sol e o enxame de espelhos ao redor |
+| [1-unity-sol-e-espelhos.png](evidencias/1-unity-sol-e-espelhos.png) | Captura do jogo na versão em Unity: o Sol e o enxame de espelhos ao redor |
